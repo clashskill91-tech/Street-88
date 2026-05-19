@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+  <title>Street 88</title>
+</head>
+<body class="min-h-screen bg-[#060606] text-white">
+  <header class="border-b border-gray-800 bg-[#0b0b0b]/95 backdrop-blur-sm">
+    <div class="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4">
+      <div class="flex items-center gap-3">
+        <img class="h-7" src="/img/Vector.svg" alt="logo">
+        <span class="text-lg font-semibold">Проезд</span>
+      </div>
+      <nav>
+        <ul class="flex flex-wrap items-center gap-8 text-sm text-gray-200">
+          <li><a class="transition hover:text-white" href="#">Покупателям</a></li>
+          <li><a class="transition hover:text-white" href="#">Сотрудничество</a></li>
+          <li><a class="transition hover:text-white" href="#">Доставка</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="border-b border-gray-800 bg-[#090909]/95">
+    <div class="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-5">
+      <div>
+        <a class="inline-flex items-center gap-3 rounded-sm border-4 border-green-700 bg-green-700/90 px-6 py-3 text-3xl font-bold tracking-tight text-white shadow-[0_0_30px_rgba(0,255,0,0.2)]" href="#">
+          STREET 88
+        </a>
+      </div>
+      <div>
+        <ul class="flex flex-wrap items-center gap-8 text-base">
+          <li><a class="inline-flex items-center rounded-sm bg-green-600 px-5 py-3 font-semibold text-black transition hover:bg-green-500" href="#">Главная</a></li>
+          <li><a class="transition hover:text-green-400" href="#">Корзина</a></li>
+          <li><a class="transition hover:text-green-400" href="#">Меню</a></li>
+          <li><a class="transition hover:text-green-400" href="#">О нас</a></li>
+          <li><a class="transition hover:text-green-400" href="#">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="relative overflow-hidden bg-black">
+      <div class="absolute inset-0 bg-[url('/img/food.png')] bg-cover bg-center opacity-80"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/40 to-[#081808]/90"></div>
+      <div class="relative mx-auto flex min-h-screen max-w-[1400px] items-center px-6 py-16">
+        <div class="max-w-2xl space-y-8">
+          <span class="text-sm uppercase tracking-[0.35em] text-green-400">говядина</span>
+          <h1 class="text-6xl font-black uppercase leading-tight tracking-[-0.03em] text-[#8cff4a] md:text-[90px]">
+            Большой гамбургер
+          </h1>
+          <p class="max-w-xl text-sm leading-7 text-gray-200/90 md:text-base">
+            Свежая хрустящая булочка, листики салата, маринованный огурец с луком и небольшая котлета, сдобренная майонезом и кетчупом — таков классический портрет гамбургера. Наиболее распространенной «быстрой» еды в США, от отравления которой ежедневно на больничных койках оказываются десятки тысяч американцев.
+          </p>
+          <div class="flex flex-wrap items-center gap-4">
+            <button class="min-w-[160px] rounded border border-white/20 bg-black/70 px-8 py-4 text-lg font-semibold text-white transition hover:border-green-400 hover:text-green-300">
+              14500
+            </button>
+            <button class="min-w-[220px] rounded bg-green-600 px-8 py-4 text-lg font-semibold uppercase tracking-[0.08em] text-black transition hover:bg-green-500">
+              Просмотреть
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-800 bg-[#081908] py-10">
+    <div class="mx-auto flex max-w-[1400px] flex-col items-center justify-between gap-8 px-6 md:flex-row">
+      <div class="flex flex-col items-center gap-4 text-center md:items-start md:text-left">
+        <span class="inline-flex rounded-sm border border-white/10 bg-green-700/90 px-6 py-3 text-xl font-semibold uppercase tracking-[0.2em] text-white">STREET 88</span>
+        <p class="text-sm text-gray-200">+998 99 878 17 31</p>
+      </div>
+      <nav>
+        <ul class="flex flex-wrap items-center justify-center gap-8 text-sm text-gray-200">
+          <li><a class="transition hover:text-white" href="#">Меню</a></li>
+          <li><a class="transition hover:text-white" href="#">О нас</a></li>
+          <li><a class="transition hover:text-white" href="#">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
